@@ -1,0 +1,8 @@
+check,invalid_count
+invalid_timestamp,0
+invalid_latitude,1
+invalid_longitude,0
+invalid_amount,0
+invalid_ip,1
+duplicate_transaction_id,0
+unknown_customer,0
